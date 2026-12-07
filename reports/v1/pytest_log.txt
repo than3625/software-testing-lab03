@@ -1,0 +1,22 @@
+.....F...........................F....F.FF..F.                           [100%]
+=================================== FAILURES ===================================
+/content/stlab03_work/test_functions.py:58: assert 2 == 1
+/content/stlab03_work/test_parking_lot.py:63: AssertionError: assert True is False
+/content/stlab03_work/test_parking_lot.py:117: assert 2 == 1
+/content/stlab03_work/test_parking_lot.py:138: assert 30000 == 20000
+/content/stlab03_work/test_parking_lot.py:153: assert 40000 == 30000
+/content/stlab03_work/test_parking_lot.py:187: assert 5000 == 55000
+-------- generated xml file: /content/stlab03_work/reports/v1/junit.xml --------
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Coverage JSON written to file reports/v1/coverage.json
+- Generated html report: file:///content/stlab03_work/reports/v1/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_functions.py::TestReq02ParkedHours::test_edge_around_60_minutes_and_minimum_hour[time_out0-1]
+FAILED test_parking_lot.py::TestReq06CanEnter::test_edge_debt_at_limit_100000_not_allowed
+FAILED test_parking_lot.py::TestReq09AlreadyInside::test_negative_duplicate_check_in_raises_and_keeps_state
+FAILED test_parking_lot.py::TestReq10CheckOut::test_positive_check_out_returns_fee_and_updates_state
+FAILED test_parking_lot.py::TestReq10CheckOut::test_edge_multiple_check_outs_accumulate_revenue
+FAILED test_parking_lot.py::TestReq12LostTicket::test_positive_lost_ticket_adds_surcharge_to_fee_and_revenue
+6 failed, 40 passed in 0.91s
